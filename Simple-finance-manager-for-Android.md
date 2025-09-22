@@ -1,4 +1,4 @@
-Introduction## 
+## Introduction
 
 This application is a simple Android application that is used to manage finance across multiple accounts.  Users can add new accounts from the home page - the accounts will be categorised as either Current or Savings and Investments.  The accounts will be listed in a scrollable list and the home page will have three separate tabs (each containing a separate tab):
 
