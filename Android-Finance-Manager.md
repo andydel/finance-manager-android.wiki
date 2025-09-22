@@ -21,3 +21,5 @@ This screen is accessed via an android standard menu
 **Settings**
 A list of settings such as profile and base currency cjhoice.
 This screen is accessed via an android standard menu
+
+## Data Architecture
