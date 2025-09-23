@@ -56,6 +56,6 @@ Tables in the SQLlite database:
 * name: varchar
 
 ## Application Architecture
-The database will be accessed via an ORM used in Android applications call Room.
+The database will be accessed via an ORM used in Android applications called Room.
 
 The current balance will be calculated by taking the account starting balance and then adding each transaction in order.
