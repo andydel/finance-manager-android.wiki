@@ -19,41 +19,41 @@ A summary screen that will display calculations as to total wealth based on the 
 This screen is accessed via an android standard menu
 
 **Settings**
-A list of settings such as profile and base currency cjhoice.
+A list of settings such as profile and base currency choice.
 This screen is accessed via an android standard menu
 
 ## Data Architecture
 Tables in the SQLlite database:
 
 **Accounts**
-id: int (auto incrememnting Primary Key)
-name: varchar
-icon: varchar (link to the icon to display)
-colour: varchar
-currency: varchar
-initial_balance: float
-user_id: int (Foreign key to the users table)
+* id: int (auto incrememnting Primary Key)
+* name: varchar
+* icon: varchar (link to the icon to display)
+* colour: varchar
+* currency: varchar
+* initial_balance: float
+* user_id: int (Foreign key to the users table)
 
 **User**
-id: int (auto incrementing Primary Key)
-name: varchar
-currency: int (Foreign key to the currency table)
+* id: int (auto incrementing Primary Key)
+* name: varchar
+* currency: int (Foreign key to the currency table)
 
 **Currency**
-id: int (auto incrementing Primary Key)
-name: varchar
-symbol: varchar
+* id: int (auto incrementing Primary Key)
+* name: varchar
+* symbol: varchar
 
 **transactions**
-id: int (auto incrementing Primary Key)
-amount: float
-date: timestamp
-category: int (Foreign key to the categories table)
-account: int (Foreign key to the accounts table)
+* id: int (auto incrementing Primary Key)
+* amount: float
+* date: timestamp
+* category: int (Foreign key to the categories table)
+* account: int (Foreign key to the accounts table)
 
 **Categories**
-id: int (auto incrementing Primary Key)
-name: varchar
+* id: int (auto incrementing Primary Key)
+* name: varchar
 
 ## Application Architecture
 The database will be accessed via an ORM used in Android applications call Room.
